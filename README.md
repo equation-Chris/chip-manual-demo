@@ -1,4 +1,4 @@
-# Chip Manual AI Agent | 晶片手冊智慧代理
+# PJ1 — Chip Manual AI Agent | 晶片手冊智慧代理
 
 A multi-step AI agent built directly with the OpenAI Python SDK and Responses API, with a LangChain comparison example. All chip models, specifications and page numbers in this repository are fictional teaching data, not real hardware documentation.
 
